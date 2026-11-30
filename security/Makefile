@@ -1079,7 +1079,6 @@
     SUBDIR += py-python-jose
     SUBDIR += py-python-nmap
     SUBDIR += py-python-nss
-    SUBDIR += py-python-openid
     SUBDIR += py-python-pam
     SUBDIR += py-python-pkcs11
     SUBDIR += py-python-registry
@@ -1215,6 +1214,7 @@
     SUBDIR += rubygem-googleauth
     SUBDIR += rubygem-googleauth-gitlab
     SUBDIR += rubygem-gpgme
+    SUBDIR += rubygem-gpgme-gitlab
     SUBDIR += rubygem-gpgr
     SUBDIR += rubygem-gssapi
     SUBDIR += rubygem-haiti-hash
